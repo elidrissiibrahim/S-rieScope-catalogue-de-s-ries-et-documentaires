@@ -36,44 +36,60 @@
             <p class="text-[#BABABA] mb-[20px]">
                 Les champs marqués d’un * sont obligatoires.
             </p>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div class="flex flex-col gap-[5px] mb-[15px]">
-                    <label class="text-white" for="nom">
-                        Nom de la série *
-                    </label>
+            <form action="" id="formSerie">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="flex flex-col gap-[5px] mb-[15px]">
+                        <label class="text-white" for="nom">
+                            Nom de la série *
+                        </label>
 
-                    <input
-                        class="border border-white rounded p-[10px] text-black border-[#393939] text-white placeholder:text-[#BABABA]"
-                        id="nom" type="text" placeholder="Ex. The Bear">
+                        <input
+                            class="border border-white rounded p-[10px] text-black border-[#393939] text-white placeholder:text-[#BABABA]"
+                            id="nom" type="text" placeholder="Ex. The Bear">
+                    </div>
+
+                    <div class="flex flex-col gap-[5px] mb-[15px]">
+                        <label class="text-white" for="genre">
+                            Genre(s) *
+                            <span class="text-[#BABABA]">
+                                séparés par des virgules
+                            </span>
+                        </label>
+
+                        <input class="border border-white rounded p-[10px] text-black text-white placeholder:text-[#BABABA]"
+                            id="genre" type="text" placeholder="Ex. Drame, Comédie">
+                    </div>
+                    <div class="flex flex-col gap-[5px] mb-[15px]">
+                        <label class="text-white" for="genre">
+                            langue(s) *
+                            <span class="text-[#BABABA]">
+                                séparés par des virgules
+                            </span>
+                        </label>
+
+                        <input class="border border-white rounded p-[10px] text-black text-white placeholder:text-[#BABABA]"
+                            id="langue" type="text" placeholder="Ex. anglais, espagnol , Français">
+                    </div>
                 </div>
-
                 <div class="flex flex-col gap-[5px] mb-[15px]">
-                    <label class="text-white" for="genre">
-                        Genre(s) *
+                    <label class="text-white" for="description">
+                        Description
                         <span class="text-[#BABABA]">
-                            séparés par des virgules
+                            facultative
                         </span>
                     </label>
 
-                    <input class="border border-white rounded p-[10px] text-black text-white placeholder:text-[#BABABA]"
-                        id="genre" type="text" placeholder="Ex. Drame, Comédie">
+                    <textarea class="border border-white rounded p-[10px] text-black text-white w-full placeholder:text-[#BABABA]"
+                        id="description" placeholder="Résume la série en quelques mots..."></textarea>
                 </div>
-            </div>
-            <div class="flex flex-col gap-[5px] mb-[15px]">
-                <label class="text-white" for="description">
-                    Description
-                    <span class="text-[#BABABA]">
-                        facultative
-                    </span>
-                </label>
 
-                <textarea class="border border-white rounded p-[10px] text-black text-white w-full placeholder:text-[#BABABA]"
-                    id="description" placeholder="Résume la série en quelques mots..."></textarea>
-            </div>
-
-            <button id="ajouter" class="bg-white text-black rounded-lg p-[10px]">
-                ＋ Ajouter la série
-            </button>
+                <button id="ajouter" class="bg-white text-black rounded-lg p-[10px]">
+                    ＋ Ajouter la série
+                </button>
+                <button id="btnmodifier" class="bg-white text-black rounded-lg p-[10px] hidden">
+                   modifier
+                </button>
+            </form>
         </section>
 
         <section>

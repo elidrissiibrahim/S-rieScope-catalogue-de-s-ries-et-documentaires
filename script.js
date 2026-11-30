@@ -26,6 +26,7 @@ async function recuperaionData() {
     select.addEventListener("change", () => {
         filtrer(movies);
     });
+    
     btnAjouter.addEventListener("click", () => {
         if (nom.value.trim() === "" || genre.value.trim() === "") {
             alert("Veuillez remplir les champs obligatoires");
